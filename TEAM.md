@@ -1,11 +1,17 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Nguyễn Thành Danh (Cá nhân — kiêm toàn bộ vai P1–P5)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603493
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Thành Danh | 2202603493 | P1 | Trưởng hợp đồng: `starter/contracts.py` (CP1) |
+| Nguyễn Thành Danh | 2202603493 | P2 | Trưởng đo: `starter/full_chain.py`, `starter/compare.py` (CP2, CP4) |
+| Nguyễn Thành Danh | 2202603493 | P3 | Trưởng quy lỗi: `starter/attribution.py` (CP3) |
+| Nguyễn Thành Danh | 2202603493 | P4 | Trưởng sửa sản phẩm: `product/*.py` (CP4) |
+| Nguyễn Thành Danh | 2202603493 | P5 | Trưởng hồ sơ & demo: `starter/readiness.py`, `READINESS.md`, `DEMO_SCRIPT.md` (CP0, CP5, CP6) |
+
+_Ghi chú: Thực hiện cá nhân toàn bộ 5 vai P1–P5; MSHV đầy đủ `2A202603493` (cột MSHV chỉ ghi chữ số `2202603493` theo định dạng kiểm tra tự động của `run.py`)._
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
